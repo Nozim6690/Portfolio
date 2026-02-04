@@ -1,0 +1,135 @@
+.fullstack {
+  background: var(--color-bg-secondary);
+}
+
+.fullstack .section-subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.fullstack__skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 4rem;
+}
+
+.fullstack__skill-group {
+  padding: 1.5rem;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.fullstack__skill-group h4 {
+  color: var(--color-fullstack);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.fullstack__skill-group p {
+  color: var(--color-text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.fullstack__projects-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 2rem;
+}
+
+.fullstack__projects {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Full-stack specific card styles */
+.project-card--fullstack .project-card__number--fullstack {
+  color: var(--color-fullstack);
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.project-card__star-item--fullstack {
+  background: var(--color-bg-tertiary);
+}
+
+.project-card__star-label--fullstack {
+  color: var(--color-fullstack);
+}
+
+.project-card__features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.project-card__feature {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.project-card__feature svg {
+  color: var(--color-fullstack);
+}
+
+.project-card__link--fullstack:hover {
+  color: var(--color-fullstack);
+}
+
+/* Architecture diagram styling */
+.fullstack__architecture {
+  margin-top: 4rem;
+  padding: 2rem;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.fullstack__architecture-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.fullstack__stack {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.fullstack__stack-layer {
+  padding: 1rem;
+  background: var(--color-bg-secondary);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.fullstack__stack-layer h5 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-fullstack);
+  margin-bottom: 0.5rem;
+}
+
+.fullstack__stack-layer p {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fullstack__stack {
+    grid-template-columns: 1fr;
+  }
+}
